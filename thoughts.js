@@ -119,6 +119,125 @@ var THOUGHTS = [
 
   /* ▼▼▼ ADD YOUR NEWEST THOUGHT JUST BELOW THIS LINE ▼▼▼ */
 
+     {
+    id: '011',
+    section: 'mountains',
+    title: 'Run When You Can, Walk When You Must',
+    date: '2026-12-11',
+    read: 10,
+    excerpt: 'Three trail runs, from 25 km in the Jawadhu forests to my first 50 km ultra in the Western Ghats, and the mantra that got me through all of them.',
+    body: [
+      'On roads, you mostly run against the clock. On trails, you meet Mother Earth in her raw form: ground, roots, rocks, mud and climbs. There is no pressure on pace. It’s just you against nature, and a cutoff that is doable if you’ve trained well.',
+
+      'We owe our existence to nature. A few minutes in her lap is enough to refresh you and shake off whatever our civilised ambitions have put you through. People meet nature in different ways. Trekkers walk into it. Runners run through it. And for me, trail runs have always felt a little more refreshing than the road.',
+
+      { type: 'heading', text: 'Jawadhu: the first trail' },
+
+      'Energised by my first half marathon, and nudged along by a few mates from my training group, I signed up for the Jawadhu Hill Run on 1 November 2025, in the 25 km category. It was my first proper trail. I had done the Chennai Trail in the 16 km category, but that was mostly flat mud and dry forest. This was my first time meeting the hills in running shoes. Since Kolukkumalai, I had trekked Velliangiri and Netravati, stories I’ll come back to another time.',
+
+      'I faintly remember my social science teacher mentioning the Jawadhu Hills in a geography lesson on Tamil Nadu: one of the scattered ranges that make up the broken chain of the Eastern Ghats.',
+
+      'The run started just after sunrise, and the excitement at the start line felt like a road race. Being new, I took it really slowly. The course began on village roads, then moved into lush green fields and forest dotted with lakes. For the first 10 km or so I ran with my group. Then we drifted apart, each finding nature at our own frequency.',
+
+      'It’s easy to get lost on a trail if you miss the markings. Organisers tie coloured ribbons along the course, and back then I didn’t even own a GPS watch. So I moved carefully whenever I was alone. Sooner or later I’d spot someone ahead on the right path, and that gave me a push to catch up.',
+
+      'Then came a hill where nobody was running. Everyone was trudging. That’s where I found the mantra I’ve carried on every trail since: *run when you can, walk when you must.*',
+
+      {
+        type: 'image',
+        src: 'media/Me_on_the_rocks_Jawadhu.jpg',
+        caption: 'Jawadhu, 2025. Mid-race on my first proper trail, and my first taste of the Eastern Ghats in running shoes.'
+      },
+
+      'Around the halfway mark, we were served breakfast. I refuelled, and the terrain changed: deep forest, hills and streams, until about the 18th km, when village life appeared again, with people living rustic, minimal lives. I loved seeing that. With about 7 km to go, I saw a few runners ahead stopping to pick custard apples from the trees, and I was handed a piece too. Children came out to cheer us on.',
+
+      'I finished comfortably within the cutoff.',
+
+      { type: 'heading', text: 'Bison: a step up' },
+
+      'After a break and a stint of road running, the trails called me back, much as John Muir’s mountains called him, which I quoted in Thought #005. This time it was Yercaud, in the Shevaroy Hills, another part of Tamil Nadu’s Eastern Ghats. Chennai people know Yercaud as a hill-station getaway. Trail runners know it for the Bison Ultra. On 7 June 2026, with my running group, I ran the 36 km category, a real step up in both distance and training.',
+
+      'I trained on the slopes of the Anjur hills, and they taught me humility the hard way: I fell twice. But I came to race day knowing what I was in for.',
+
+      'I took the first 7 km slowly, mostly on road, leading away from the start point at Heaven’s Ledge. Then the trail turned into coffee plantations and stayed there for another 8 to 10 km. I had seen tea in Kolukkumalai and Munnar. This was my first time seeing coffee. I soaked in the views and the oxygen, as always.',
+
+      {
+        type: 'image',
+        src: 'media/Coffee_Estate_Inside_Bison.jpg',
+        caption: 'Bison. Coffee on one side, stone wall on the other, and the trail between.'
+      },
+
+      'Then the climbs and descents began. When the going gets tough, the tough get going, and my mantra kept me moving. At one point it became a proper trek: a steep rock climb. I took it slowly. The view at the top was splendid. It may sound like an overstatement, but words fail me here. Maybe that’s what nature does to someone who is prosaic rather than poetic.',
+
+      {
+        type: 'image',
+        src: 'media/Me_after_ascent_with_View_Bison.JPG',
+        caption: 'Bison Ultra, 2026. The hills behind me are why the walking was worth it.'
+      },
+
+      'On one of those ascents, I fell into step with a fit young runner. We only spoke briefly, but he showed me how to take the climbs, and I carried that advice for the rest of the race.',
+
+      'The trail then moved from forest to hills and plantations. My hydration pack mattered a lot here; on a long run, staying hydrated is everything. A runner from my group kept me company from the 25th to the 30th km, before his 45 km course split off for an extra loop. At the 30 km aid station, I needed pain spray as cramps began to creep in. But the will to finish was stronger. I eased into a walk-run. This time I had a GPS watch, and it helped me pace each section.',
+
+      'Another running buddy caught up with me, and we finished together. It reminded me of the African proverb:',
+
+      {
+        type: 'quote',
+        text: 'If you want to go fast, go alone. If you want to go far, go together.',
+        cite: 'African proverb'
+      },
+
+      'About 500 metres before the finish, we came upon a veteran runner bravely working his way up the last climb. My friend and I saluted and cheered him as we went past.',
+
+      { type: 'heading', text: 'Malnad: the first true ultra' },
+
+      'Then came the most recent test, and the hardest: 50 km at the Malnad Ultra in Mallandur, near Chikkamagaluru, on 28 November 2026. After two Eastern Ghats trails, this one brought me back to the Western Ghats, where my mountain story began. It was my first true ultra.',
+
+      'I had planned to put everything I’d learnt into practice. The terrain was like Bison’s: coffee plantations and hills. And when I trained on the same Anjur slopes this time, I didn’t fall once.',
+
+      'Before our start, we watched the 100 km runners set off, about two hundred of them. I had immense respect for them. Their cutoff was around 23 hours, which meant running my course twice, including through the night. I still think of that with some trepidation.',
+
+      'From around the halfway mark, the course was lined with placards. One borrowed a line usually credited to Sir Edmund Hillary, who with Tenzing Norgay first stood on top of Everest.',
+
+      {
+        type: 'image',
+        src: 'media/Real_Conquest_Malnad.JPG',
+        caption: 'Some placards could have been written by the mountain itself.'
+      },
+
+      'The one that stayed with me most was this:',
+
+      {
+        type: 'quote',
+        text: 'Depression cannot hit a moving target, so keep moving!',
+        cite: 'A placard on the Malnad course'
+      },
+
+      'It reminded me of the runner dressed as the asura of Depression in Bengaluru (Thought #009). Twice now, the trail and the road have told me the same thing.',
+
+      'Between the 36th and 42nd km, I fell into conversation with a veteran trail runner, gracefully aged, very fit, and far faster than me. I joked that he was making me feel bad and setting a real benchmark. He laughed. Then he pulled away and proved me right.',
+
+      'On the same course, I ran into the young runner from Bison again. He told me Malnad would be his last trail race before retiring. I’d been planning the same. I’m just not sure I’ll find another activity that gives me such a rush, pain included, once I do.',
+
+      'One more placard, propped among the coffee bushes, read: *Remember the time when you thought this was impossible! Look at you now!* A few years earlier, 10 km had seemed daunting. That morning I was more than forty kilometres into the Western Ghats.',
+
+      { type: 'heading', text: 'Stepping away while the voice is still sweet' },
+
+      'My plan for Malnad was to test the waters before my one, and hopefully only, full marathon in Mumbai in January. After that, I intend to retire from long distances and stick to 10 km at most, unless something else pulls me back.',
+
+      'So far, running has been kind to me. I haven’t had a single injury, and I’m grateful for that. There’s a Malayalam saying I keep coming back to:',
+
+      {
+        type: 'quote',
+        text: 'സ്വരം നന്നായിരിക്കുമ്പോൾ തന്നെ പാട്ട് നിർത്തണം.',
+        cite: '*Swaram nannayirikkumbol thanne paattu nirthanam.* Stop singing while your voice is still sweet.'
+      },
+
+      'I’d like to step away gracefully from the things I’m good at, before the inevitable decline. Whether it’s singing or running.'
+    ],
+    stayed: 'On a trail, the hill decides when you run and when you walk. Knowing when to stop for good is the same lesson, just on a longer course.'
+  },
+
   {
     id: '010',
     section: 'music',
